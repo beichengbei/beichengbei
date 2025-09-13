@@ -4,6 +4,8 @@ I am a graduate student in **Computational Linguistics**, having just transition
 
 My research interest is: What is the possibility of combining **Large Language Models** and **Creative Writing**?
 
+My profile sign is the Chinese character **dì**:  Wood 木 on the left, Big 大 on the right. A lone tree standing, yet full of might...
+
 <!--
 **beichengbei/beichengbei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
