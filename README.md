@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi, I'm Bay 👋
+
+I am a graduate student in **Computational Linguistics**, having just transitioned from **Mathematics** to **Linguistics**.
+
+My research interest is: What is the possibility of combining **Large Language Models** and **Creative Writing**?
 
 <!--
 **beichengbei/beichengbei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
