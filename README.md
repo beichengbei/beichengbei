@@ -1,8 +1,10 @@
 ## Hi, I'm Bay 👋
 
-I am a graduate student in **Computational Linguistics**, having just transitioned from **Mathematics** to **Linguistics**.
+I am a graduate student in **Computational Linguistics** at the University of Rochester, with a bachelor's degree in **Mathematics**.
 
-My research interest is: What is the possibility of combining **Large Language Models** and **Creative Writing**?
+I study the **intentionality** of large language models: can a model understand and complete what a person intends? My questions have moved from semantics to narrative to intention, and I now work on **attitude predicates**, testing how far model judgments agree with human judgments.
+
+My first-author paper at CMN'26 [probes BERT embeddings for narrative dimensions](https://arxiv.org/abs/2604.10786).
 
 My profile sign is the Chinese character **dì**:  Wood 木 on the left, Big 大 on the right. A lone tree standing, yet full of might...
 
